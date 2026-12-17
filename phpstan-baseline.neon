@@ -37,18 +37,6 @@ parameters:
 			path: src/Color/ColorSpaceRestrictor.php
 
 		-
-			message: '#^Binary operation "\+" between non\-empty\-string and 0 results in an error\.$#'
-			identifier: binaryOp.invalid
-			count: 1
-			path: src/CssManager.php
-
-		-
-			message: '#^Variable \$tag might not be defined\.$#'
-			identifier: variable.undefined
-			count: 1
-			path: src/CssManager.php
-
-		-
 			message: '#^Method Mpdf\\Mpdf\:\:GetJspacing\(\) invoked with 4 parameters, 5 required\.$#'
 			identifier: arguments.count
 			count: 2
@@ -59,12 +47,6 @@ parameters:
 			identifier: variable.undefined
 			count: 1
 			path: src/DirectWrite.php
-
-		-
-			message: '#^Access to an undefined property Mpdf\\Mpdf\:\:\$ktForms\.$#'
-			identifier: property.notFound
-			count: 3
-			path: src/Form.php
 
 		-
 			message: '#^PHPDoc tag @throws has invalid value \(\\Kdyby\\StrictObjects\\\\Mpdf\\MpdfException\)\: Unexpected token "\\\\\\\\Mpdf\\\\MpdfException", expected TOKEN_HORIZONTAL_WS at offset 74 on line 3$#'
@@ -91,20 +73,8 @@ parameters:
 			path: src/Form.php
 
 		-
-			message: '#^Variable \$dif might not be defined\.$#'
-			identifier: variable.undefined
-			count: 1
-			path: src/Gif/ColorTable.php
-
-		-
 			message: '#^Binary operation "\+" between non\-empty\-string and 0 results in an error\.$#'
 			identifier: binaryOp.invalid
-			count: 1
-			path: src/Gradient.php
-
-		-
-			message: '#^Comparison operation "\<" between \(array\|float\|int\) and 1 results in an error\.$#'
-			identifier: smaller.invalid
 			count: 1
 			path: src/Gradient.php
 
@@ -199,12 +169,6 @@ parameters:
 			path: src/Image/ImageProcessor.php
 
 		-
-			message: '#^Binary operation "\*" between \(list\<string\>\|string\|null\) and \-1 results in an error\.$#'
-			identifier: binaryOp.invalid
-			count: 1
-			path: src/Image/Svg.php
-
-		-
 			message: '#^Binary operation "\*" between 0\.3333333333333333 and string results in an error\.$#'
 			identifier: binaryOp.invalid
 			count: 2
@@ -225,13 +189,7 @@ parameters:
 		-
 			message: '#^Binary operation "\+" between string and \(float\|int\) results in an error\.$#'
 			identifier: binaryOp.invalid
-			count: 1
-			path: src/Image/Svg.php
-
-		-
-			message: '#^Binary operation "\+" between string and \(float\|int\|int\<1, max\>\) results in an error\.$#'
-			identifier: binaryOp.invalid
-			count: 2
+			count: 3
 			path: src/Image/Svg.php
 
 		-
@@ -262,12 +220,6 @@ parameters:
 			message: '#^Unary operation "\-" on string results in an error\.$#'
 			identifier: unaryOp.invalid
 			count: 50
-			path: src/Image/Svg.php
-
-		-
-			message: '#^Variable \$c in isset\(\) always exists and is not nullable\.$#'
-			identifier: isset.variable
-			count: 1
 			path: src/Image/Svg.php
 
 		-
@@ -309,7 +261,7 @@ parameters:
 		-
 			message: '#^Binary operation "\*" between string and 100 results in an error\.$#'
 			identifier: binaryOp.invalid
-			count: 4
+			count: 1
 			path: src/Mpdf.php
 
 		-
@@ -358,30 +310,6 @@ parameters:
 			message: '#^Call to sprintf contains 0 placeholders, 1 value given\.$#'
 			identifier: argument.sprintf
 			count: 1
-			path: src/Mpdf.php
-
-		-
-			message: '#^Comparison operation "\<" between \(float\|int\) and \(array\|float\|int\) results in an error\.$#'
-			identifier: smaller.invalid
-			count: 2
-			path: src/Mpdf.php
-
-		-
-			message: '#^Comparison operation "\>" between \(array\|float\|int\) and \(float\|int\) results in an error\.$#'
-			identifier: greater.invalid
-			count: 1
-			path: src/Mpdf.php
-
-		-
-			message: '#^Comparison operation "\>" between \(float\|int\) and \(array\|float\|int\) results in an error\.$#'
-			identifier: greater.invalid
-			count: 4
-			path: src/Mpdf.php
-
-		-
-			message: '#^Comparison operation "\>" between array\|float\|int and 0 results in an error\.$#'
-			identifier: greater.invalid
-			count: 2
 			path: src/Mpdf.php
 
 		-
@@ -451,18 +379,6 @@ parameters:
 			path: src/Mpdf.php
 
 		-
-			message: '#^Variable \$b2 might not be defined\.$#'
-			identifier: variable.undefined
-			count: 4
-			path: src/Mpdf.php
-
-		-
-			message: '#^Variable \$bb might not be defined\.$#'
-			identifier: variable.undefined
-			count: 1
-			path: src/Mpdf.php
-
-		-
 			message: '#^Variable \$bbox_bb might not be defined\.$#'
 			identifier: variable.undefined
 			count: 2
@@ -513,13 +429,13 @@ parameters:
 		-
 			message: '#^Variable \$bbox_x might not be defined\.$#'
 			identifier: variable.undefined
-			count: 10
+			count: 2
 			path: src/Mpdf.php
 
 		-
 			message: '#^Variable \$bbox_y might not be defined\.$#'
 			identifier: variable.undefined
-			count: 10
+			count: 2
 			path: src/Mpdf.php
 
 		-
@@ -544,12 +460,6 @@ parameters:
 			message: '#^Variable \$bodystyle in isset\(\) always exists and is not nullable\.$#'
 			identifier: isset.variable
 			count: 1
-			path: src/Mpdf.php
-
-		-
-			message: '#^Variable \$cbord might not be defined\.$#'
-			identifier: variable.undefined
-			count: 2
 			path: src/Mpdf.php
 
 		-
@@ -649,12 +559,6 @@ parameters:
 			path: src/Mpdf.php
 
 		-
-			message: '#^Variable \$glyphIDtoUni might not be defined\.$#'
-			identifier: variable.undefined
-			count: 1
-			path: src/Mpdf.php
-
-		-
 			message: '#^Variable \$glyphYorigin might not be defined\.$#'
 			identifier: variable.undefined
 			count: 5
@@ -691,37 +595,13 @@ parameters:
 			path: src/Mpdf.php
 
 		-
-			message: '#^Variable \$leveladj might not be defined\.$#'
-			identifier: variable.undefined
-			count: 4
-			path: src/Mpdf.php
-
-		-
 			message: '#^Variable \$llm might not be defined\.$#'
 			identifier: variable.undefined
 			count: 2
 			path: src/Mpdf.php
 
 		-
-			message: '#^Variable \$lx1 might not be defined\.$#'
-			identifier: variable.undefined
-			count: 7
-			path: src/Mpdf.php
-
-		-
 			message: '#^Variable \$lx2 might not be defined\.$#'
-			identifier: variable.undefined
-			count: 7
-			path: src/Mpdf.php
-
-		-
-			message: '#^Variable \$ly1 might not be defined\.$#'
-			identifier: variable.undefined
-			count: 7
-			path: src/Mpdf.php
-
-		-
-			message: '#^Variable \$ly2 might not be defined\.$#'
 			identifier: variable.undefined
 			count: 7
 			path: src/Mpdf.php
@@ -759,7 +639,7 @@ parameters:
 		-
 			message: '#^Variable \$p might not be defined\.$#'
 			identifier: variable.undefined
-			count: 2
+			count: 1
 			path: src/Mpdf.php
 
 		-
@@ -777,7 +657,7 @@ parameters:
 		-
 			message: '#^Variable \$ratio might not be defined\.$#'
 			identifier: variable.undefined
-			count: 1
+			count: 2
 			path: src/Mpdf.php
 
 		-
@@ -830,12 +710,6 @@ parameters:
 
 		-
 			message: '#^Variable \$sp_type might not be defined\.$#'
-			identifier: variable.undefined
-			count: 1
-			path: src/Mpdf.php
-
-		-
-			message: '#^Variable \$t might not be defined\.$#'
 			identifier: variable.undefined
 			count: 1
 			path: src/Mpdf.php
@@ -940,42 +814,6 @@ parameters:
 			message: '#^Array has 2 duplicate keys with value ''rphf'' \(''rphf'', ''rphf''\)\.$#'
 			identifier: array.duplicateKey
 			count: 1
-			path: src/Otl.php
-
-		-
-			message: '#^Comparison operation "\>" between array\|float\|int\|string\|false\|null and 0 results in an error\.$#'
-			identifier: greater.invalid
-			count: 5
-			path: src/Otl.php
-
-		-
-			message: '#^Comparison operation "\>\=" between int and \(array\|float\|int\) results in an error\.$#'
-			identifier: greaterOrEqual.invalid
-			count: 1
-			path: src/Otl.php
-
-		-
-			message: '#^Comparison operation "\>\=" between int\<0, max\> and \(array\|float\|int\) results in an error\.$#'
-			identifier: greaterOrEqual.invalid
-			count: 1
-			path: src/Otl.php
-
-		-
-			message: '#^Offset int on array\{\} in isset\(\) does not exist\.$#'
-			identifier: isset.offset
-			count: 2
-			path: src/Otl.php
-
-		-
-			message: '#^Offset int\<0, max\> on array\{\} in isset\(\) does not exist\.$#'
-			identifier: isset.offset
-			count: 4
-			path: src/Otl.php
-
-		-
-			message: '#^Offset int\<1, max\> on array\{\} in isset\(\) does not exist\.$#'
-			identifier: isset.offset
-			count: 2
 			path: src/Otl.php
 
 		-
@@ -1111,12 +949,6 @@ parameters:
 			path: src/Otl.php
 
 		-
-			message: '#^Comparison operation "\>\=" between \(float\|int\) and \(array\|float\|int\) results in an error\.$#'
-			identifier: greaterOrEqual.invalid
-			count: 1
-			path: src/OtlDump.php
-
-		-
 			message: '#^Undefined variable\: \$rtlPUAarr$#'
 			identifier: variable.undefined
 			count: 1
@@ -1142,12 +974,6 @@ parameters:
 
 		-
 			message: '#^Variable \$MarkGlyphSetsDef_offset might not be defined\.$#'
-			identifier: variable.undefined
-			count: 1
-			path: src/OtlDump.php
-
-		-
-			message: '#^Variable \$arr might not be defined\.$#'
 			identifier: variable.undefined
 			count: 1
 			path: src/OtlDump.php
@@ -1189,12 +1015,6 @@ parameters:
 			path: src/Shaper/Indic.php
 
 		-
-			message: '#^Comparison operation "\>\=" between \(float\|int\) and \(array\|float\|int\) results in an error\.$#'
-			identifier: greaterOrEqual.invalid
-			count: 1
-			path: src/TTFontFile.php
-
-		-
 			message: '#^PHPDoc tag @throws has invalid value \(\\Kdyby\\StrictObjects\\\\Mpdf\\MpdfException\)\: Unexpected token "\\\\\\\\Mpdf\\\\MpdfException", expected TOKEN_HORIZONTAL_WS at offset 74 on line 3$#'
 			identifier: phpDoc.parseError
 			count: 2
@@ -1219,27 +1039,9 @@ parameters:
 			path: src/TTFontFile.php
 
 		-
-			message: '#^Variable \$arr might not be defined\.$#'
-			identifier: variable.undefined
-			count: 1
-			path: src/TTFontFile.php
-
-		-
 			message: '#^Variable \$backtrackGlyphs might not be defined\.$#'
 			identifier: variable.undefined
 			count: 6
-			path: src/TTFontFile.php
-
-		-
-			message: '#^Variable \$format might not be defined\.$#'
-			identifier: variable.undefined
-			count: 1
-			path: src/TTFontFile.php
-
-		-
-			message: '#^Variable \$glyphData might not be defined\.$#'
-			identifier: variable.undefined
-			count: 2
 			path: src/TTFontFile.php
 
 		-
@@ -1279,12 +1081,6 @@ parameters:
 			path: src/TTFontFile.php
 
 		-
-			message: '#^Variable \$up might not be defined\.$#'
-			identifier: variable.undefined
-			count: 3
-			path: src/TTFontFile.php
-
-		-
 			message: '#^Binary operation "&" between '''' and 1 results in an error\.$#'
 			identifier: binaryOp.invalid
 			count: 1
@@ -1293,12 +1089,6 @@ parameters:
 		-
 			message: '#^Binary operation "&" between '''' and 32 results in an error\.$#'
 			identifier: binaryOp.invalid
-			count: 1
-			path: src/TTFontFileAnalysis.php
-
-		-
-			message: '#^Comparison operation "\>\=" between \(float\|int\) and \(non\-empty\-array\|float\|int\<min, \-1\>\|int\<1, max\>\) results in an error\.$#'
-			identifier: greaterOrEqual.invalid
 			count: 1
 			path: src/TTFontFileAnalysis.php
 
@@ -1339,24 +1129,6 @@ parameters:
 			path: src/Tag/BlockTag.php
 
 		-
-			message: '#^Offset ''bgcolor'' on array\{cells\: array, wc\: array, hr\: array, is_tfoot\: array\<int\<0, max\>, true\>, nestedpos\?\: array\{\(float\|int\)\}\} in isset\(\) does not exist\.$#'
-			identifier: isset.offset
-			count: 3
-			path: src/Tag/Table.php
-
-		-
-			message: '#^Offset ''trbackground\-images'' on array\{cells\: array, wc\: array, hr\: array, is_tfoot\: array\<int\<0, max\>, true\>, nestedpos\?\: array\{\(float\|int\)\}\} in isset\(\) does not exist\.$#'
-			identifier: isset.offset
-			count: 2
-			path: src/Tag/Table.php
-
-		-
-			message: '#^Offset ''trgradients'' on array\{cells\: array, wc\: array, hr\: array, is_tfoot\: array\<int\<0, max\>, true\>, nestedpos\?\: array\{\(float\|int\)\}\} in isset\(\) does not exist\.$#'
-			identifier: isset.offset
-			count: 2
-			path: src/Tag/Table.php
-
-		-
 			message: '#^Variable \$added_page might not be defined\.$#'
 			identifier: variable.undefined
 			count: 5
@@ -1371,7 +1143,7 @@ parameters:
 		-
 			message: '#^Variable \$fullpage might not be defined\.$#'
 			identifier: variable.undefined
-			count: 2
+			count: 5
 			path: src/Tag/Table.php
 
 		-
@@ -1383,7 +1155,7 @@ parameters:
 		-
 			message: '#^Variable \$maxrowheight might not be defined\.$#'
 			identifier: variable.undefined
-			count: 2
+			count: 3
 			path: src/Tag/Table.php
 
 		-
@@ -1401,7 +1173,7 @@ parameters:
 		-
 			message: '#^Variable \$tableheight might not be defined\.$#'
 			identifier: variable.undefined
-			count: 4
+			count: 6
 			path: src/Tag/Table.php
 
 		-
@@ -1489,24 +1261,6 @@ parameters:
 			path: src/Writer/FontWriter.php
 
 		-
-			message: '#^Variable \$codeToGlyph might not be defined\.$#'
-			identifier: variable.undefined
-			count: 1
-			path: src/Writer/FontWriter.php
-
-		-
-			message: '#^Variable \$fontstream might not be defined\.$#'
-			identifier: variable.undefined
-			count: 2
-			path: src/Writer/FontWriter.php
-
-		-
-			message: '#^Variable \$ttfontsize might not be defined\.$#'
-			identifier: variable.undefined
-			count: 1
-			path: src/Writer/FontWriter.php
-
-		-
 			message: '#^PHPDoc tag @throws has invalid value \(\\Kdyby\\StrictObjects\\\\Mpdf\\MpdfException\)\: Unexpected token "\\\\\\\\Mpdf\\\\MpdfException", expected TOKEN_HORIZONTAL_WS at offset 74 on line 3$#'
 			identifier: phpDoc.parseError
 			count: 2
@@ -1535,24 +1289,6 @@ parameters:
 			identifier: phpDoc.parseError
 			count: 2
 			path: src/Writer/MetadataWriter.php
-
-		-
-			message: '#^Access to an undefined property Mpdf\\Mpdf\:\:\$_obj_stack\.$#'
-			identifier: property.notFound
-			count: 5
-			path: src/Writer/ObjectWriter.php
-
-		-
-			message: '#^Access to an undefined property Mpdf\\Mpdf\:\:\$current_parser\.$#'
-			identifier: property.notFound
-			count: 1
-			path: src/Writer/ObjectWriter.php
-
-		-
-			message: '#^Access to an undefined property Mpdf\\Mpdf\:\:\$parsers\.$#'
-			identifier: property.notFound
-			count: 1
-			path: src/Writer/ObjectWriter.php
 
 		-
 			message: '#^Access to constant TYPE_STREAM on an unknown class pdf_parser\.$#'
